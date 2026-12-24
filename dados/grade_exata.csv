@@ -1,0 +1,159 @@
+﻿disciplina,subturma,professor,periodo,tipo_local,sala,dia,horario,turno
+Lab. SEI,G2,Professor 05,EC6 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Seg,M1,M
+RCI,,Professor 01,EC2 - 2023,sala,37,Seg,M1,M
+GPS,,Professor 13,EC8 - 2023,sala,39,Seg,M1,M
+Lab. CSD,G1,Professor 22,EC6 - 2023,lab_info,40 - LAB INF III,Seg,M1,M
+Lab. SEI,G2,Professor 05,EC6 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Seg,M2,M
+RCI,,Professor 01,EC2 - 2023,sala,37,Seg,M2,M
+GPS,,Professor 13,EC8 - 2023,sala,39,Seg,M2,M
+Lab. CSD,G1,Professor 22,EC6 - 2023,lab_info,40 - LAB INF III,Seg,M2,M
+Lab. SDC,G2,Professor 05,EC2 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Seg,M3,M
+GO,,Professor 13,EC8 - 2023,sala,37,Seg,M3,M
+LFA,,Professor 14,EC6 - 2023,sala,39,Seg,M3,M
+Lab. FPII,G1,Professor 09,EC2 - 2023,lab_info,47 - LAB INF I,Seg,M3,M
+Lab. SDC,G2,Professor 05,EC2 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Seg,M4,M
+GO,,Professor 13,EC8 - 2023,sala,37,Seg,M4,M
+LFA,,Professor 14,EC6 - 2023,sala,39,Seg,M4,M
+Lab. FPII,G1,Professor 09,EC2 - 2023,lab_info,47 - LAB INF I,Seg,M4,M
+BDI,,Professor 11,EC2 - 2023,sala,37,Seg,M5,M
+SEI,,Professor 05,EC6 - 2023,sala,39,Seg,M5,M
+BDI,,Professor 11,EC2 - 2023,sala,37,Seg,M6,M
+SEI,,Professor 05,EC6 - 2023,sala,39,Seg,M6,M
+Lab. AOCII,,Professor 03,EC4 - 2023,lab_info,23 - LAB ENG SOFTWARE,Seg,T1,T
+IS-EC,,Professor 17,EC10,sala,39,Seg,T1,T
+Lab. AOCII,,Professor 03,EC4 - 2023,lab_info,23 - LAB ENG SOFTWARE,Seg,T2,T
+CFVR,,Professor 08,EC1 - 2023,sala,37,Seg,T2,T
+IS-EC,,Professor 17,EC10,sala,39,Seg,T2,T
+CFVR,,Professor 08,EC1 - 2023,sala,37,Seg,T3,T
+MP-EC,,Professor 22,EC9,sala,39,Seg,T3,T
+Lab. AEDI,G2,Professor 10,EC4 - 2023,lab_info,47 - LAB INF I,Seg,T3,T
+FE-MOFT,G1,Professor 07,EC4 - 2023,lab_fis,LAB. DE FÍSICA,Seg,T3,T
+MP-EC,,Professor 22,EC9,sala,39,Seg,T4,T
+Lab. AEDI,G2,Professor 10,EC4 - 2023,lab_info,47 - LAB INF I,Seg,T4,T
+FE-MOFT,G1,Professor 07,EC4 - 2023,lab_fis,LAB. DE FÍSICA,Seg,T4,T
+F-OFT,,Professor 04,EC4 - 2023,sala,39,Seg,T5,T
+F-OFT,,Professor 04,EC4 - 2023,sala,39,Seg,T6,T
+FPII,,Professor 09,EC2 - 2023,sala,39,Ter,M1,M
+CD II,G1,Professor 21,EC8 - 2023,lab_info,40 - LAB INF III,Ter,M1,M
+FPII,,Professor 09,EC2 - 2023,sala,39,Ter,M2,M
+CD II,G1,Professor 21,EC8 - 2023,lab_info,40 - LAB INF III,Ter,M2,M
+Lab. CSD,G2,Professor 22,EC6 - 2023,lab_info,23 - LAB ENG SOFTWARE,Ter,M3,M
+Otimi. I,,Professor 21,EC8 - 2023,sala,37,Ter,M3,M
+MD,,Professor 03,EC2 - 2023,sala,39,Ter,M3,M
+TE. Lab. Prog. Func.,G1,Professor 12,EC6 - 2023,lab_info,40 - LAB INF III,Ter,M3,M
+Lab. CSD,G2,Professor 22,EC6 - 2023,lab_info,23 - LAB ENG SOFTWARE,Ter,M4,M
+Otimi. I,,Professor 21,EC8 - 2023,sala,37,Ter,M4,M
+MD,,Professor 03,EC2 - 2023,sala,39,Ter,M4,M
+TE. Lab. Prog. Func.,G1,Professor 12,EC6 - 2023,lab_info,40 - LAB INF III,Ter,M4,M
+TE. Prog. Func.,,Professor 12,EC6 - 2023,sala,37,Ter,M5,M
+SDC,,Professor 18,EC2 - 2023,sala,39,Ter,M5,M
+IA II,G2,Professor 02,EC8 - 2023,lab_info,47 - LAB INF I,Ter,M5,M
+TE. Prog. Func.,,Professor 12,EC6 - 2023,sala,37,Ter,M6,M
+SDC,,Professor 18,EC2 - 2023,sala,39,Ter,M6,M
+IA II,G2,Professor 02,EC8 - 2023,lab_info,47 - LAB INF I,Ter,M6,M
+AEDI,,Professor 10,EC4 - 2023,sala,37,Ter,T1,T
+Estágio-EC,,Professor 02,EC10,sala,39,Ter,T1,T
+AEDI,,Professor 10,EC4 - 2023,sala,37,Ter,T2,T
+Estágio-EC,,Professor 02,EC10,sala,39,Ter,T2,T
+CFVR,,Professor 08,EC1 - 2023,sala,37,Ter,T3,T
+AOCII,,Professor 03,EC4 - 2023,sala,39,Ter,T3,T
+CFVR,,Professor 08,EC1 - 2023,sala,37,Ter,T4,T
+AOCII,,Professor 03,EC4 - 2023,sala,39,Ter,T4,T
+TE. Prog. C,,Professor 03,EC5 - 2023,lab_info,23 - LAB ENG SOFTWARE,Ter,T5,T
+CFVVII,,Professor 06,EC4 - 2023,sala,39,Ter,T5,T
+TE. Prog. C,,Professor 03,EC5 - 2023,lab_info,23 - LAB ENG SOFTWARE,Ter,T6,T
+CFVVII,,Professor 06,EC4 - 2023,sala,39,Ter,T6,T
+GAAL,,Professor 20,EC2 - 2023,sala,37,Qua,M1,M
+GPS,,Professor 02,EC6 - 2023,sala,39,Qua,M1,M
+GAAL,,Professor 20,EC2 - 2023,sala,37,Qua,M2,M
+GPS,,Professor 02,EC6 - 2023,sala,39,Qua,M2,M
+Lab. SEI,G1,Professor 05,EC6 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qua,M3,M
+Otimi. I,,Professor 21,EC8 - 2023,sala,37,Qua,M3,M
+MD,,Professor 03,EC2 - 2023,sala,39,Qua,M3,M
+TE. Lab. Prog. Func.,G2,Professor 12,EC6 - 2023,lab_info,40 - LAB INF III,Qua,M3,M
+Lab. SEI,G1,Professor 05,EC6 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qua,M4,M
+Otimi. I,,Professor 21,EC8 - 2023,sala,37,Qua,M4,M
+MD,,Professor 03,EC2 - 2023,sala,39,Qua,M4,M
+TE. Lab. Prog. Func.,G2,Professor 12,EC6 - 2023,lab_info,40 - LAB INF III,Qua,M4,M
+Lab. SDC,G1,Professor 05,EC2 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qua,M5,M
+EST,,Professor 22,EC6 - 2023,sala,39,Qua,M5,M
+CD II,G1,Professor 21,EC8 - 2023,lab_info,40 - LAB INF III,Qua,M5,M
+Lab. SDC,G1,Professor 05,EC2 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qua,M6,M
+EST,,Professor 22,EC6 - 2023,sala,39,Qua,M6,M
+CD II,G1,Professor 21,EC8 - 2023,lab_info,40 - LAB INF III,Qua,M6,M
+CG-EC,,Professor 16,EC8,lab_info,20 - LAB INF IV,Qua,T1,T
+CG-EC,,Professor 16,EC8,lab_info,20 - LAB INF IV,Qua,T2,T
+TE. Prog. C,,Professor 03,EC5 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qua,T2,T
+EDO,,Professor 19,EC4 - 2023,sala,37,Qua,T2,T
+TE. Prog. C,,Professor 03,EC5 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qua,T3,T
+EDO,,Professor 19,EC4 - 2023,sala,37,Qua,T3,T
+CDI,,Professor 11,EC7 - 2023,lab_info,40 - LAB INF III,Qua,T3,T
+Lab. AEDI,G1,Professor 10,EC4 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qua,T4,T
+CFVR,,Professor 08,EC1 - 2023,sala,37,Qua,T4,T
+CDI,,Professor 11,EC7 - 2023,lab_info,40 - LAB INF III,Qua,T4,T
+Lab. MS,G2,Professor 15,EC4 - 2023,lab_info,47 - LAB INF I,Qua,T4,T
+Lab. AEDI,G1,Professor 10,EC4 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qua,T5,T
+CFVR,,Professor 08,EC1 - 2023,sala,37,Qua,T5,T
+Lab. MS,G2,Professor 15,EC4 - 2023,lab_info,47 - LAB INF I,Qua,T5,T
+PW,G2,Professor 21,EC2 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qui,M1,M
+CSD,,Professor 22,EC6 - 2023,sala,39,Qui,M1,M
+PW,G2,Professor 21,EC2 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qui,M2,M
+CSD,,Professor 22,EC6 - 2023,sala,39,Qui,M2,M
+CD II,G2,Professor 21,EC8 - 2023,lab_info,20 - LAB INF IV,Qui,M3,M
+IA II,G1,Professor 02,EC8 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qui,M3,M
+IS,,Professor 06,EC2 - 2023,sala,37,Qui,M3,M
+EST,,Professor 22,EC6 - 2023,sala,39,Qui,M3,M
+CD II,G2,Professor 21,EC8 - 2023,lab_info,20 - LAB INF IV,Qui,M4,M
+IA II,G1,Professor 02,EC8 - 2023,lab_info,23 - LAB ENG SOFTWARE,Qui,M4,M
+IS,,Professor 06,EC2 - 2023,sala,37,Qui,M4,M
+EST,,Professor 22,EC6 - 2023,sala,39,Qui,M4,M
+LFA,,Professor 14,EC6 - 2023,sala,39,Qui,M5,M
+PW,G1,Professor 21,EC2 - 2023,lab_info,40 - LAB INF III,Qui,M5,M
+LFA,,Professor 14,EC6 - 2023,sala,39,Qui,M6,M
+PW,G1,Professor 21,EC2 - 2023,lab_info,40 - LAB INF III,Qui,M6,M
+EDO,,Professor 19,EC4 - 2023,sala,37,Qui,T1,T
+TCCI-EP,,Professor 13,EC9,sala,39,Qui,T1,T
+EDO,,Professor 19,EC4 - 2023,sala,37,Qui,T2,T
+TCCI-EP,,Professor 13,EC9,sala,39,Qui,T2,T
+CG-EC,,Professor 16,EC8,lab_info,20 - LAB INF IV,Qui,T3,T
+Lab. Cic. E.E.,G1,Professor 05,EC1 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qui,T3,T
+TCCII-EP,,Professor 13,EC10,sala,37,Qui,T3,T
+F-OFT,,Professor 04,EC4 - 2023,sala,39,Qui,T3,T
+CG-EC,,Professor 16,EC8,lab_info,20 - LAB INF IV,Qui,T4,T
+Lab. Cic. E.E.,G1,Professor 05,EC1 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qui,T4,T
+TCCII-EP,,Professor 13,EC10,sala,37,Qui,T4,T
+F-OFT,,Professor 04,EC4 - 2023,sala,39,Qui,T4,T
+Lab. Cic. E.E.,G2,Professor 05,EC1 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qui,T5,T
+MS,,Professor 11,EC4 - 2023,sala,39,Qui,T5,T
+Lab. Cic. E.E.,G2,Professor 05,EC1 - 2023,lab_ce,24 - LAB CIRCUITOS ELÉTRICOS E ELETRÔNICOS,Qui,T6,T
+MS,,Professor 11,EC4 - 2023,sala,39,Qui,T6,T
+Lab. FPII,G2,Professor 09,EC2 - 2023,lab_info,23 - LAB ENG SOFTWARE,Sex,M1,M
+CSD,,Professor 22,EC6 - 2023,sala,39,Sex,M1,M
+Lab. FPII,G2,Professor 09,EC2 - 2023,lab_info,23 - LAB ENG SOFTWARE,Sex,M2,M
+CSD,,Professor 22,EC6 - 2023,sala,39,Sex,M2,M
+CD II,G2,Professor 21,EC8 - 2023,lab_info,20 - LAB INF IV,Sex,M3,M
+IA II,G1,Professor 02,EC8 - 2023,lab_info,23 - LAB ENG SOFTWARE,Sex,M3,M
+GAAL,,Professor 20,EC2 - 2023,sala,37,Sex,M3,M
+SEI,,Professor 05,EC6 - 2023,sala,39,Sex,M3,M
+CD II,G2,Professor 21,EC8 - 2023,lab_info,20 - LAB INF IV,Sex,M4,M
+IA II,G1,Professor 02,EC8 - 2023,lab_info,23 - LAB ENG SOFTWARE,Sex,M4,M
+GAAL,,Professor 20,EC2 - 2023,sala,37,Sex,M4,M
+SEI,,Professor 05,EC6 - 2023,sala,39,Sex,M4,M
+IS,,Professor 06,EC2 - 2023,sala,37,Sex,M5,M
+IA II,G2,Professor 02,EC8 - 2023,lab_info,47 - LAB INF I,Sex,M5,M
+IS,,Professor 06,EC2 - 2023,sala,37,Sex,M6,M
+IA II,G2,Professor 02,EC8 - 2023,lab_info,47 - LAB INF I,Sex,M6,M
+CSPEC-EC,,Professor 13,EC10,sala,37,Sex,T1,T
+CFVVII,,Professor 06,EC4 - 2023,sala,39,Sex,T1,T
+CSPEC-EC,,Professor 13,EC10,sala,37,Sex,T2,T
+CFVVII,,Professor 06,EC4 - 2023,sala,39,Sex,T2,T
+Lab. MS,G1,Professor 15,EC4 - 2023,lab_info,20 - LAB INF IV,Sex,T3,T
+Cic. E.E.,,Professor 18,EC1 - 2023,sala,37,Sex,T3,T
+FE-MOFT,G2,Professor 07,EC4 - 2023,lab_fis,LAB. DE FÍSICA,Sex,T3,T
+Lab. MS,G1,Professor 15,EC4 - 2023,lab_info,20 - LAB INF IV,Sex,T4,T
+Cic. E.E.,,Professor 18,EC1 - 2023,sala,37,Sex,T4,T
+CDI,,Professor 11,EC7 - 2023,lab_info,40 - LAB INF III,Sex,T4,T
+FE-MOFT,G2,Professor 07,EC4 - 2023,lab_fis,LAB. DE FÍSICA,Sex,T4,T
+AEDI,,Professor 10,EC4 - 2023,sala,37,Sex,T5,T
+CDI,,Professor 11,EC7 - 2023,lab_info,40 - LAB INF III,Sex,T5,T
+AEDI,,Professor 10,EC4 - 2023,sala,37,Sex,T6,T
